@@ -165,6 +165,91 @@ retrieval mechanisms to leverage external knowledge for improved predictions.
 
       Broadcast the aggregated global weights to all clients via the message pool.
 
+OFA
+---
+
+One-For-All - a prompt-based graph foundation model that unifies heterogeneous
+graph tasks under a single backbone using a Mixture-of-Experts (MoE) feature
+aligner and Node-of-Interest (NOI) prompt injection.
+
+**Key Features:**
+
+- MoE-based feature alignment across heterogeneous clients
+- Masked feature reconstruction for self-supervised pretraining
+- Node-of-Interest (NOI) prompt injection per task type
+- Shared backbone reused by the standard FedAvg client/server loop
+
+OFA is implemented as a specialized trainer (:class:`~mm_openfgl.trainers.ofa.OFATrainer`)
+that first pretrains the backbone and MoE, then runs downstream federated learning with
+the standard FedAvg client/server. See :doc:`trainer` for the trainer API.
+
+GFSE
+----
+
+Graph Foundation model with Structure Encoding. Performs structural pretraining
+to learn transferable structural representations, then fine-tunes a frozen
+encoder for downstream federated tasks.
+
+**Key Features:**
+
+- Structure-aware self-supervised pretraining
+- Frozen encoder transfer to downstream tasks
+- Compatible with the standard FedAvg client/server loop
+
+.. automodule:: mm_openfgl.flcore.gfse.client
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: mm_openfgl.flcore.gfse.server
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+GQT
+---
+
+Graph Query Transformer - a vector-quantized graph foundation model with
+pretrain and finetune phases for multi-task graph learning.
+
+**Key Features:**
+
+- Vector quantization for discrete graph tokens
+- Two-phase pretrain / finetune schedule
+- Multi-task graph representation learning
+
+.. automodule:: mm_openfgl.flcore.gqt.client
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: mm_openfgl.flcore.gqt.server
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+SwapGT
+------
+
+SwapGT - a graph foundation model with pretrain and finetune stages that learns
+transferable representations through token-swapping self-supervision.
+
+**Key Features:**
+
+- Token-swapping self-supervised pretraining
+- Pretrain / finetune two-stage schedule
+- FedAvg-style client/server aggregation
+
+.. automodule:: mm_openfgl.flcore.swapgt.client
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+.. automodule:: mm_openfgl.flcore.swapgt.server
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
 Usage Example
 -------------
 
