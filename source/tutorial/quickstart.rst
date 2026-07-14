@@ -203,4 +203,4 @@ Next Steps
 
 - Learn about :doc:`configuration` options
 - Explore :doc:`custom_algorithms` to implement your own methods
-- Check the :doc:`../api/flcore` for detailed API documentation
+- Check the :doc:`../api/federated_algorithms` for detailed API documentation

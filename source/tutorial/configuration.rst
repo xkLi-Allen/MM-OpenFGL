@@ -255,4 +255,4 @@ Next Steps
 
 - Check :doc:`quickstart` for running experiments
 - Explore :doc:`custom_algorithms` for implementing new methods
-- See :doc:`../api/flcore` for detailed API reference
+- See :doc:`../api/federated_algorithms` for detailed API reference

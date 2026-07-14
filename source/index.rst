@@ -202,7 +202,9 @@ For more detailed examples and tutorials, refer to the :doc:`tutorial/quickstart
    :maxdepth: 2
    :caption: API Documentation:
 
-   api/flcore
+   api/base
+   api/federated_algorithms
+   api/foundation_models
    api/model
    api/task
    api/trainer

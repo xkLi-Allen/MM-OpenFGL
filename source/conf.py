@@ -55,7 +55,15 @@ autodoc_mock_imports = [
     "scipy",
     "sklearn",
     "torchmetrics",
-    "peft"
+    "peft",
+    "pymetis",
+    "ray",
+    "ogb",
+    "networkx",
+    "pandas",
+    "PIL",
+    "cvxpy",
+    "omegaconf"
 ]
 
 

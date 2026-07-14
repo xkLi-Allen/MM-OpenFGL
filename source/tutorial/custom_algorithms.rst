@@ -327,7 +327,7 @@ Debugging Tips
 Next Steps
 ----------
 
-- Review existing algorithms in :doc:`../api/flcore`
+- Review existing algorithms in :doc:`../api/federated_algorithms`
 - Explore model architectures in :doc:`../api/model`
 - Check task implementations in :doc:`../api/task`
 - See :doc:`configuration` for experiment parameters

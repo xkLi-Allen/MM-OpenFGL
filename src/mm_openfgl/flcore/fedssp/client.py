@@ -4,10 +4,10 @@ from mm_openfgl.flcore.base import BaseClient
 
 
 class FedSSPClient(BaseClient):
-    """
-    A lightweight FedSSP client adapted to the MM_OpenFGL training loop.
+    """A lightweight FedSSP client adapted to the MM_OpenFGL training loop.
 
     We follow the framework contract:
+
     - Pull global weights from ``message_pool['server']['weight']`` before local training.
     - Train locally using ``task.train`` while injecting a consensus regularizer on the
       batch-level embedding mean.

@@ -16,6 +16,7 @@ class FedGCClient(BaseClient):
     """Client for the FedGC (Federated Graph Condensation) algorithm.
 
     FedGC enhances local graph representations through a two-stage process:
+
     1. Self-training with pseudo labels to expand the labeled training set.
     2. Graph Information Bottleneck (GIB) refinement to learn compressed,
        informative node representations.
@@ -241,7 +242,7 @@ class FedGCClient(BaseClient):
         }
 
     # -------------------- self-train stage --------------------
-    def self_train(self, ratio: float = None):
+    def self_train(self, ratio=None):
         """Add pseudo labels from val/test into training set based on current self-train model."""
         if ratio is None:
             ratio = self.self_train_ratio
