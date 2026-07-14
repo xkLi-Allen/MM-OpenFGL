@@ -1,0 +1,70 @@
+name: g2text
+context: "all" # text_only, all
+
+# 邻居相关
+neighbor_mode: "embedding" # raw, embedding
+max_text_neighbors: 4
+max_image_neighbors: 4
+n_text_tokens: 4
+n_visual_tokens: 4
+position_type: "gnn" # none, gnn
+num_neighbor_layers: 1
+
+# 2. 模型相关配置
+
+generation_model: "google-t5/t5-large"
+text_model: "FacebookAI/xlm-roberta-base"
+visual_model: "openai/clip-vit-large-patch14"
+decoder_only: true
+freeze_lm: false
+
+# 生成参数
+max_input_length: 1024
+max_output_length: 128
+
+# PEFT (LoRA)
+peft_type: "none" # none, lora, prefix
+lora_r: 64
+lora_alpha: 1
+lora_dropout: 0.0
+
+# 3. 训练相关配置
+
+seed: 42
+start_epoch: 0
+epochs: 5
+
+# 步数与Batch
+steps_per_epoch: 100
+val_steps_per_epoch: 30
+per_device_train_batch_size: 4
+per_device_val_batch_size: 16
+dataloader_num_workers: 4
+
+# 优化器
+learning_rate: 0.001
+weight_decay: 0.01
+adam_beta1: 0.9
+adam_beta2: 0.95
+grad_accumulation_steps: 4
+grad_clip: 0.5
+lr_warmup_steps: 2000
+lr_schedule_step_size: 5
+lr_schedule_gamma: 0.1
+
+# 精度
+fp16: true
+bf16: false
+
+# 其他
+resume: null
+test: false
+print_freq: 50
+overwrite_cache: false
+
+# 4. 日志配置
+
+project: "MM-OpenFGL"
+run_name: "G2Text"
+log_dir: "./model_weights"
+save_dir: "./model_weights"

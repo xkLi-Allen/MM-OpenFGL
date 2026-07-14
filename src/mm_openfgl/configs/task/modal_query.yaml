@@ -1,0 +1,5 @@
+# Modal query task configuration
+query_mode: both  # v2t | t2v | both
+temperature: 0.07
+use_projection: true
+projection_dim: null

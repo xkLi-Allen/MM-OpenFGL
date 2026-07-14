@@ -1,0 +1,12 @@
+name: TestDataset
+data_root: /tmp
+graph_path: /tmp/test_graph.dgl
+v_emb_path: /tmp/test_emb.npy
+t_emb_path: /tmp/test_emb.npy
+train_ratio: 0.6
+val_ratio: 0.2
+test_ratio: 0.2
+lp_val_ratio: 0.2
+lp_test_ratio: 0.2
+edge_split_path: None
+num_neg: 50

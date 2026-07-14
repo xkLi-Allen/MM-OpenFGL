@@ -1,0 +1,21 @@
+config = {
+    "rw_steps": 8,
+    "max_nodes": 512,
+    "pse_dim": 64,
+    "encoder_hidden_dim": 128,
+    "encoder_layers": 4,
+    "encoder_heads": 4,
+    "pretrain_lr": 1e-3,
+    "pretrain_weight_decay": 5e-4,
+    "spd_pairs": 512,
+    "spd_max_hops": 6,
+    "motif_dim": 3,
+    "motif_max_nodes": 512,
+    "community_pairs": 512,
+    "community_margin": 0.2,
+    "gcl_temp": 0.2,
+    "gcl_edge_drop": 0.2,
+    "gcl_feat_drop": 0.2,
+    "gcl_proj_dim": 64,
+    "loss_eps": 1e-8
+}

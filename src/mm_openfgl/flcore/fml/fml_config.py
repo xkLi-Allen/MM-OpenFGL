@@ -1,0 +1,4 @@
+config = {
+    "alpha": 0.5,
+    "beta": 0.5,
+}
