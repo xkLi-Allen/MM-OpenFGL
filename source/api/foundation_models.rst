@@ -1,5 +1,5 @@
-Graph Foundation Models
-=======================
+GFMs
+====
 
 This module contains implementations of graph foundation models that can be used
 in federated learning scenarios. These models represent the latest advances in

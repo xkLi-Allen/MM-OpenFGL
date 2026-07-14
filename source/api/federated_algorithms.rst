@@ -1,15 +1,12 @@
-Federated Learning Algorithms
-==============================
+FLCORE
+======
 
 This module contains implementations of federated learning algorithms for graph data.
 Each algorithm consists of a client class and a server class that coordinate to train
 models in a distributed manner while preserving data privacy.
 
-Basic Federated Learning
--------------------------
-
 FedAvg
-~~~~~~
+------
 
 Federated Averaging - the foundational federated learning algorithm. Clients train
 locally and the server performs weighted averaging of model parameters.
@@ -25,7 +22,7 @@ locally and the server performs weighted averaging of model parameters.
     :show-inheritance:
 
 FedProx
-~~~~~~~
+-------
 
 Federated Proximal - adds a proximal term to handle system heterogeneity.
 
@@ -40,7 +37,7 @@ Federated Proximal - adds a proximal term to handle system heterogeneity.
     :show-inheritance:
 
 SCAFFOLD
-~~~~~~~~
+--------
 
 Stochastic Controlled Averaging for Federated Learning - uses control variates
 to correct for client drift.
@@ -56,7 +53,7 @@ to correct for client drift.
     :show-inheritance:
 
 MOON
-~~~~
+----
 
 Model-Contrastive Federated Learning - uses contrastive learning to align
 local and global model representations.
@@ -71,11 +68,8 @@ local and global model representations.
     :undoc-members:
     :show-inheritance:
 
-Graph-Specific Federated Learning
-----------------------------------
-
 FCGL
-~~~~
+----
 
 Federated Collaborative Graph Learning - designed specifically for federated
 graph learning with graph-aware aggregation.
@@ -91,7 +85,7 @@ graph learning with graph-aware aggregation.
     :show-inheritance:
 
 FedSage+
-~~~~~~~~
+--------
 
 .. py:module:: mm_openfgl.flcore.fedsage_plus
 
@@ -137,7 +131,7 @@ reconstructs a filled subgraph, and then federatively trains a GraphSAGE classif
       Broadcast the updated global model parameters to all clients.
 
 FedGC
-~~~~~
+-----
 
 Federated Graph Condensation - learns compact synthetic graphs via gradient matching.
 
@@ -152,7 +146,7 @@ Federated Graph Condensation - learns compact synthetic graphs via gradient matc
     :show-inheritance:
 
 FGC
-~~~
+---
 
 Federated Graph Contrastive Learning - standalone graph condensation with PGE-based
 adjacency generation.
@@ -163,7 +157,7 @@ adjacency generation.
     :show-inheritance:
 
 FedStar
-~~~~~~~
+-------
 
 Federated learning with structure-aware aggregation.
 
@@ -177,11 +171,8 @@ Federated learning with structure-aware aggregation.
     :undoc-members:
     :show-inheritance:
 
-Knowledge Distillation Based
------------------------------
-
 FedKD
-~~~~~
+-----
 
 Federated Knowledge Distillation - transfers knowledge between heterogeneous models.
 
@@ -196,7 +187,7 @@ Federated Knowledge Distillation - transfers knowledge between heterogeneous mod
     :show-inheritance:
 
 FedProto
-~~~~~~~~
+--------
 
 Federated Prototypical Learning - learns class prototypes for knowledge transfer.
 
@@ -211,7 +202,7 @@ Federated Prototypical Learning - learns class prototypes for knowledge transfer
     :show-inheritance:
 
 FedTGP
-~~~~~~
+------
 
 Federated learning with topology-guided prototypes.
 
@@ -225,11 +216,8 @@ Federated learning with topology-guided prototypes.
     :undoc-members:
     :show-inheritance:
 
-Personalized Federated Learning
---------------------------------
-
 FedMAC
-~~~~~~
+------
 
 Federated learning with model-agnostic meta-learning and clustering.
 
@@ -244,7 +232,7 @@ Federated learning with model-agnostic meta-learning and clustering.
     :show-inheritance:
 
 MH-pFLID
-~~~~~~~~
+--------
 
 Multi-head personalized federated learning with invariance and diversity.
 
@@ -259,7 +247,7 @@ Multi-head personalized federated learning with invariance and diversity.
     :show-inheritance:
 
 FedSPA
-~~~~~~
+------
 
 Federated learning with personalized sparse attention.
 
@@ -274,7 +262,7 @@ Federated learning with personalized sparse attention.
     :show-inheritance:
 
 LG-FedAvg
-~~~~~~~~~
+---------
 
 Local-Global Federated Averaging for personalized graph learning.
 
@@ -288,11 +276,8 @@ Local-Global Federated Averaging for personalized graph learning.
     :undoc-members:
     :show-inheritance:
 
-Graph Topology Aware
---------------------
-
 FedGM
-~~~~~
+-----
 
 Federated Graph Matching - aligns graph structures across clients.
 
@@ -307,7 +292,7 @@ Federated Graph Matching - aligns graph structures across clients.
     :show-inheritance:
 
 FedGTA
-~~~~~~
+------
 
 Federated Graph Topology Aggregation.
 
@@ -322,7 +307,7 @@ Federated Graph Topology Aggregation.
     :show-inheritance:
 
 FedIIH
-~~~~~~
+------
 
 Federated learning with inter-intra heterogeneity modeling.
 
@@ -337,7 +322,7 @@ Federated learning with inter-intra heterogeneity modeling.
     :show-inheritance:
 
 FedLAP
-~~~~~~
+------
 
 Federated learning with local attention pooling.
 
@@ -351,11 +336,8 @@ Federated learning with local attention pooling.
     :undoc-members:
     :show-inheritance:
 
-Multimodal Federated Learning
-------------------------------
-
 FedMM
-~~~~~
+-----
 
 Federated Multimodal Learning - handles heterogeneous modalities across clients.
 
@@ -370,7 +352,7 @@ Federated Multimodal Learning - handles heterogeneous modalities across clients.
     :show-inheritance:
 
 FedMVP
-~~~~~~
+------
 
 Federated Multimodal with View-specific Prototypes.
 
@@ -384,11 +366,8 @@ Federated Multimodal with View-specific Prototypes.
     :undoc-members:
     :show-inheritance:
 
-Self-Supervised Federated Learning
------------------------------------
-
 FedSSP
-~~~~~~
+------
 
 Federated Self-Supervised Pre-training with consensus regularization.
 
@@ -402,11 +381,8 @@ Federated Self-Supervised Pre-training with consensus regularization.
     :undoc-members:
     :show-inheritance:
 
-Advanced Methods
-----------------
-
 FIARSE
-~~~~~~
+------
 
 Federated learning with instance-aware representation sharing.
 
@@ -421,7 +397,7 @@ Federated learning with instance-aware representation sharing.
     :show-inheritance:
 
 FML
-~~~
+---
 
 Federated Meta-Learning for graph tasks.
 
@@ -436,7 +412,7 @@ Federated Meta-Learning for graph tasks.
     :show-inheritance:
 
 PEPsy
-~~~~~
+-----
 
 Privacy-enhanced personalized federated learning.
 
@@ -451,7 +427,7 @@ Privacy-enhanced personalized federated learning.
     :show-inheritance:
 
 REEFL
-~~~~~
+-----
 
 Robust and efficient federated learning for graphs.
 
@@ -466,7 +442,7 @@ Robust and efficient federated learning for graphs.
     :show-inheritance:
 
 S2FGL
-~~~~~
+-----
 
 Structure and Semantics for Federated Graph Learning.
 

@@ -43,6 +43,14 @@ Modal Retrieval
     :undoc-members:
     :show-inheritance:
 
+Modal Alignment
+---------------
+
+.. automodule:: mm_openfgl.task.modal_align
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
 Graph-to-Text
 -------------
 
@@ -89,4 +97,35 @@ Graph-to-Text
       :param device: The device to use.
       :param prefix: ``"val"`` or ``"test"`` — controls whether step count is limited.
       :return: BLEU\@4 score.
+
+Graph-to-Image
+--------------
+
+.. py:module:: mm_openfgl.task.g2image_task
+
+.. py:class:: G2ImageTask(args, client_id, data, data_dir, device)
+
+   Graph-to-Image generation task. Extends :class:`~mm_openfgl.task.base.BaseTask`.
+
+   This task generates images from graph-structured data by conditioning a diffusion
+   model (U-Net) on graph neighborhood representations produced by a GNN encoder. The
+   GNN-conditioned diffusion adapter injects node/neighbor embeddings into the denoising
+   backbone so that generated images reflect the local graph context.
+
+   :param args: Configuration arguments containing task settings, model paths, and training hyperparameters.
+   :param client_id: The ID of the federated learning client.
+   :param data: The graph data object.
+   :param data_dir: Directory path for the dataset.
+   :param device: The device (CPU/GPU) to run the model on.
+
+   .. py:method:: train()
+
+      Main training loop for graph-to-image generation. Builds the diffusion configuration,
+      constructs the GNN-conditioned diffusion adapter, and optimizes the denoising objective
+      over the local dataset.
+
+   .. py:method:: evaluate()
+
+      Evaluate the trained model, generating images conditioned on graph context and
+      computing image-quality metrics.
 

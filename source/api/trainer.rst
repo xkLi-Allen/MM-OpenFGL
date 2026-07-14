@@ -57,10 +57,42 @@ OFA Trainer
     :undoc-members:
     :show-inheritance:
 
-Modal Generation Trainer
-~~~~~~~~~~~~~~~~~~~~~~~~
+RAGraph Trainer
+~~~~~~~~~~~~~~~
 
-.. automodule:: mm_openfgl.trainers.modal_generation
+.. automodule:: mm_openfgl.trainers.ragraph
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+AnyGraph Trainer
+~~~~~~~~~~~~~~~~
+
+.. automodule:: mm_openfgl.trainers.anygraph
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+GQT Trainer
+~~~~~~~~~~~
+
+.. automodule:: mm_openfgl.trainers.gqt
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+GFSE Trainer
+~~~~~~~~~~~~
+
+.. automodule:: mm_openfgl.trainers.gfse
+    :members:
+    :undoc-members:
+    :show-inheritance:
+
+SwapGT Trainer
+~~~~~~~~~~~~~~
+
+.. automodule:: mm_openfgl.trainers.swapgt
     :members:
     :undoc-members:
     :show-inheritance:
